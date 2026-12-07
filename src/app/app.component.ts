@@ -661,7 +661,9 @@ export class AppComponent implements OnInit {
       return;
     }
     this.bookError.set('');
-    this.booked.set('يوم ' + this.viewDate + ' · ' + this.viewSlot);
+    const d = new Date(this.viewDate + 'T12:00:00');
+    const nice = isNaN(d.getTime()) ? this.viewDate : d.toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' });
+    this.booked.set('يوم ' + nice + ' · ' + this.viewSlot);
     this.flash('تم حجز المعاينة — هنأكد على واتساب');
   }
 
@@ -685,7 +687,7 @@ export class AppComponent implements OnInit {
     const id = 'AR-' + Math.floor(2000 + Math.random() * 7000);
     const img = 'img/p' + (1 + Math.floor(Math.random() * 12)) + '.png';
     const p: Property = {
-      id, title: f.title, area: f.area, city: f.area, type: f.type, purpose: f.purpose,
+      id, title: f.title, area: f.area, city: 'من المالك', type: f.type, purpose: f.purpose,
       price: +f.price, beds: +f.beds || 0, baths: 2, size: +f.size, img,
       gallery: [img], desc: f.desc || 'وحدة معروضة من المالك مباشرة على مساحة.', features: ['من المالك مباشرة', 'معاينة مجانية'],
       delivery: 'متاحة للمعاينة', agent: { name: 'كريم الشاذلي', role: 'مستشار عقاري', phone: '201234567890', whatsapp: '201234567890' },
