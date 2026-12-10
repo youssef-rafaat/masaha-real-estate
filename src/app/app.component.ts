@@ -16,7 +16,7 @@ import { PROPERTIES, Property, TYPES, AREAS } from './data';
       <p class="flex items-center gap-2"><app-icon name="pin" [size]="12"/> القاهرة · الشيخ زايد · العاصمة الإدارية</p>
       <div class="flex items-center gap-4">
         <span class="hidden sm:inline font-mono tracking-widest">SAT–THU 10:00–19:00</span>
-        <a href="tel:+201234567890" class="flex items-center gap-1.5 hover:text-acid-400" dir="ltr"><app-icon name="phone" [size]="12"/> 0100 000 0000</a>
+        <a href="tel:+201278004938" class="flex items-center gap-1.5 hover:text-acid-400" dir="ltr"><app-icon name="phone" [size]="12"/> 0127 800 4938</a>
       </div>
     </div>
   </div>
@@ -61,7 +61,7 @@ import { PROPERTIES, Property, TYPES, AREAS } from './data';
     <div class="mx-auto grid max-w-[1240px] gap-10 px-4 py-12 md:grid-cols-[1.05fr_0.95fr] md:gap-8 md:px-6 md:py-16">
       <div class="fade-up">
         <p class="label mb-4 flex items-center gap-2 text-coal-950/60 dark:text-bone-100/60">
-          <span class="h-1.5 w-1.5 bg-acid-500"></span> ١٢٤٠ وحدة معروضة النهارده
+          <span class="h-1.5 w-1.5 bg-acid-500"></span> ١٢ وحدة متاحة للمعاينة
         </p>
         <h1 class="text-4xl font-semibold leading-[1.15] tracking-tight md:text-5xl">
           اعرف السعر الحقيقي<br>
@@ -491,7 +491,7 @@ export class AppComponent implements OnInit {
   slots = ['صباحاً ١٠–١٢', 'ظهراً ١٢–٣', 'بعد الضهر ٤–٦', 'مساءً ٦–٨'];
   quickAreas = ['القاهرة الجديدة', 'الشيخ زايد', 'المعادي', 'العاصمة الإدارية'];
   stats = [
-    { v: '١٢٤٠', k: 'وحدة معروضة' },
+    { v: '١٢', k: 'وحدة معروضة' },
     { v: '٨', k: 'مناطق مغطاة' },
     { v: '١٢', k: 'سنة في السوق' },
     { v: '٤.٨', k: 'تقييم العملاء' }
@@ -690,7 +690,7 @@ export class AppComponent implements OnInit {
       id, title: f.title, area: f.area, city: 'من المالك', type: f.type, purpose: f.purpose,
       price: +f.price, beds: +f.beds || 0, baths: 2, size: +f.size, img,
       gallery: [img], desc: f.desc || 'وحدة معروضة من المالك مباشرة على مساحة.', features: ['من المالك مباشرة', 'معاينة مجانية'],
-      delivery: 'متاحة للمعاينة', agent: { name: 'كريم الشاذلي', role: 'مستشار عقاري', phone: '201234567890', whatsapp: '201234567890' },
+      delivery: 'متاحة للمعاينة', agent: { name: 'كريم الشاذلي', role: 'مستشار عقاري', phone: '201278004938', whatsapp: '201278004938' },
       own: true, addedAt: -1
     };
     const next = [p, ...this.props()];
