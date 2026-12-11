@@ -303,7 +303,7 @@ import { PROPERTIES, Property, TYPES, AREAS } from './data';
       </div>
       <div class="flex gap-2">
         <button type="button" (click)="showAdd.set(true)" class="bg-acid-400 px-4 py-2.5 text-xs font-bold text-coal-950 hover:bg-acid-300">أضف عقارك</button>
-        <a href="tel:+201234567890" class="border border-white/25 px-4 py-2.5 text-xs font-semibold hover:bg-white/10">كلّم مستشار</a>
+        <a href="tel:+201278004938" class="border border-white/25 px-4 py-2.5 text-xs font-semibold hover:bg-white/10">كلّم مستشار</a>
       </div>
     </div>
   </section>
@@ -327,7 +327,7 @@ import { PROPERTIES, Property, TYPES, AREAS } from './data';
       </div>
       <div class="text-xs">
         <p class="mb-2 font-semibold text-bone-100">تواصل</p>
-        <p class="mb-1" dir="ltr">+20 100 000 0000</p>
+        <p class="mb-1" dir="ltr">+20 127 800 4938</p>
         <p class="mb-1">hello&#64;masaha.eg</p>
         <p>القاهرة الجديدة · مصر</p>
       </div>
